@@ -1,0 +1,4 @@
+timestamp,language,status,category,diagnostic
+2026-12-11T12:03:36,Python,error,DatabaseError,"SyntaxError: '(' was never closed (line 1, column 6)"
+2026-12-11T12:04:40,C++,warning,DatabaseError,g++ not installed; check unavailable.
+2026-12-11T12:15:17,Python,error,DatabaseError,"SyntaxError: '(' was never closed (line 1, column 6)"
